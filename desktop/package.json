@@ -1,5 +1,5 @@
 {
-  "name": "red-convert-desktop",
+  "name": "muse-desktop",
   "version": "1.9.0",
   "engines": {
     "node": ">=22 <23"
@@ -31,9 +31,9 @@
     "preview": "vite preview"
   },
   "build": {
-    "productName": "RedBox",
-    "artifactName": "RedBox-${version}-${arch}.${ext}",
-    "appId": "com.redbox.app",
+    "productName": "Muse",
+    "artifactName": "Muse-${version}-${arch}.${ext}",
+    "appId": "com.muse.app",
     "directories": {
       "output": "release"
     },
@@ -79,8 +79,8 @@
       "hardenedRuntime": true,
       "gatekeeperAssess": false,
       "extendInfo": {
-        "CFBundleDisplayName": "RedBox",
-        "CFBundleName": "RedBox",
+        "CFBundleDisplayName": "Muse",
+        "CFBundleName": "Muse",
         "NSCameraUsageDescription": "This app requires camera access to record videos."
       },
       "notarize": {

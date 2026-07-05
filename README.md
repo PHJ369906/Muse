@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/beav-product-hero.png" alt="Beav" width="100%">
+  <img src="./images/beav-product-hero.png" alt="Muse" width="100%">
 </p>
 
 <p align="center">
@@ -13,15 +13,15 @@
 ---
 
 <p align="center">
-  <strong>Beav</strong><br>
-  <em>Formerly RedBox</em><br>
-  <strong>面向小红书创作者的</strong><br>
-  <strong>AI自媒体创作资产底座</strong><br>
-  <em>Codex / Hermes / OpenClaw 接入 | 素材采集 | 多模态资产管理 | 稿件与封面 | 视频处理</em>
+  <strong>Muse</strong><br>
+  <em>Forked from Beav / RedBox</em><br>
+  <strong>给创作者的</strong><br>
+  <strong>AI素材与灵感工作台</strong><br>
+  <em>素材采集 | 多模态资产管理 | 选题灵感 | 稿件与封面 | 视频处理</em>
 </p>
 
 <p align="center">
-  <strong>改名通知：</strong>RedBox 现已更名为 <strong>Beav</strong>。
+  <strong>Muse</strong> 帮助自媒体和内容创作者把网页、评论、图片、视频、笔记和灵感沉淀成可检索、可复用、可交给 AI 协作的本地素材库。
 </p>
 
 <p align="center">
@@ -75,13 +75,13 @@
 
 ## 项目概览
 
-**Beav（原 RedBox）** 是一个本地优先的 AI 自媒体创作资产工作台。
+**Muse** 是一个本地优先的 AI 素材与灵感工作台，面向自媒体、内容团队和个人创作者。
 
 它解决的问题是：创作者每天会看到大量有价值的内容、评论、图片、视频和选题灵感，但这些素材通常散落在浏览器、收藏夹、截图、聊天记录和文件夹里，无法长期沉淀，也很难被 AI 稳定复用。
 
 ### 典型使用收益（基于创作者实际使用场景）
 
-在持续使用 Beav 进行内容生产的过程中，用户通常可以获得以下效率提升（具体取决于内容类型与使用深度）：
+在持续使用 Muse 进行内容生产的过程中，用户通常可以获得以下效率提升（具体取决于内容类型与使用深度）：
 
 * **素材整理时间减少约 2–3 小时 / 天**：浏览器收藏、截图、分散笔记统一进入结构化素材库后显著减少重复整理
 * **选题效率提升约 3–5 倍**：基于评论区、历史内容与素材关联检索，减少“从零找灵感”的时间成本
@@ -89,12 +89,12 @@
 
 ### 核心能力
 
-Beav 把这些内容收进一个本地工作空间：
+Muse 把这些内容收进一个本地工作空间：
 你可以通过浏览器插件保存小红书笔记、评论区、YouTube 视频、公众号文章、网页、图片和选中文字，也可以导入本地文档、图片、视频和音频。
 
 这些素材会进入知识库、素材库、媒体库、主体库和稿件工作台，成为后续 AI 创作可以检索、引用和复用的资产。
 
-基于这些资产，Beav 可以帮助你完成：
+基于这些资产，Muse 可以帮助你完成：
 
 * 从评论区和历史素材中发现选题机会
 * 生成选题 brief、图文稿、视频脚本和口播稿
@@ -102,8 +102,8 @@ Beav 把这些内容收进一个本地工作空间：
 * 管理人物、商品、品牌、场景和角色声音等长期主体资产
 * 把最终稿件、封面、媒体结果和复盘继续沉淀回工作区
 
-Beav 也可以作为 Codex、Claude Code、Hermes、OpenClaw 等外部 AI Agent 的本地创作资源层。
-外部 Agent 负责规划、推理和拆解任务，Beav 负责保存真实素材、提供上下文、执行媒体任务并管理创作产物。
+Muse 也可以作为 Codex、Claude Code、Hermes、OpenClaw 等外部 AI Agent 的本地创作资源层。
+外部 Agent 负责规划、推理和拆解任务，Muse 负责保存真实素材、提供上下文、执行媒体任务并管理创作产物。
 
 ## 核心功能
 
